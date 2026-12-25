@@ -1,7 +1,7 @@
 {
   "name": "catering-services",
   "version": "1.0.0",
-  "description": "A catering service website",
+  "description": "Brandy's catering service website",
   "main": "",
   "scripts": {
     "build": "babel js -d dist/js",
@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/clintonpi/catering-services.git"
+    "url": "git+https://github.com/bbauska/brandys-catering.git"
   },
   "keywords": [
     "madam",
@@ -19,12 +19,12 @@
     "joy",
     "catering"
   ],
-  "author": "Clinton Nkwocha",
+  "author": "Brian Bauska",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/clintonpi/catering-services/issues"
+    "url": "https://github.com/bbauska/brandys-catering/issues"
   },
-  "homepage": "https://github.com/clintonpi/catering-services#readme",
+  "homepage": "https://github.com/bbauska/brandys-catering#readme",
   "devDependencies": {
     "babel-cli": "^6.26.0",
     "babel-preset-env": "^1.7.0",
