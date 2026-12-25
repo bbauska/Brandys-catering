@@ -1,3 +1,4 @@
+/* ../dist/js/camouflage.js */
 'use strict';
 
 (function () {
