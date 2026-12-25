@@ -1,3 +1,4 @@
+/* ../dist/js/script.js of Brandys-catering for catering.bauska.org */
 'use strict';
 
 (function () {
